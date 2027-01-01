@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>IRA Quant</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <header>
+    <b>IRA</b><span id="sym">—</span>
+    <label title="Keep analysing this symbol even if you change charts"><input type="checkbox" id="pin" /> pin</label>
+    <button id="opts" title="Settings">⚙</button>
+  </header>
+  <div id="setup" hidden>
+    <h3>Connect backend</h3>
+    <p>Enter the URL of your IRA backend (the website you downloaded this extension from).</p>
+    <input id="url" placeholder="https://your-ira-backend.example" />
+    <button id="save">Save</button>
+  </div>
+  <div id="hint" hidden>Open a chart on tradingview.com — IRA will follow the symbol automatically.</div>
+  <iframe id="frame" title="IRA terminal"></iframe>
+  <footer>Read-only · no TradingView requests · paper trading only</footer>
+  <script src="config.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>IRA settings</title><link rel="stylesheet" href="panel.css" /></head>
+<body style="padding:20px;max-width:560px">
+  <h2 style="color:#38bdf8">IRA settings</h2>
+  <p>Backend URL (your IRA server):</p>
+  <input id="url" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:4px" />
+  <p><button id="save">Save</button> <span id="ok"></span></p>
+  <h3>Account-safety design</h3>
+  <ul>
+    <li>No requests to TradingView servers, no cookies permission, no DOM changes.</li>
+    <li>Only the chart URL / tab title is read to detect the symbol.</li>
+    <li>All market data comes from Delta Exchange's public API via your backend.</li>
+    <li>No order execution — paper trading only.</li>
+  </ul>
+  <script src="config.js"></script>
+  <script src="options.js"></script>
+</body></html>

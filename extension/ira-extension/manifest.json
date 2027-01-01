@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "IRA Quant Intelligence for TradingView",
+  "short_name": "IRA",
+  "version": "1.0.0",
+  "description": "Read-only adaptive quant intelligence side panel that follows your TradingView symbol. No scraping, no cookies, no automation, no orders.",
+  "permissions": ["sidePanel", "storage"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.tradingview.com/chart*", "https://*.tradingview.com/symbols/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "Open IRA Quant side panel", "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" } },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "options_page": "options.html"
+}
